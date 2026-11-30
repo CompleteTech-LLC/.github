@@ -1,3 +1,5 @@
+![Icon of a blue outlined document page with a folded azure corner, a gold heart and two horizontal bars on a pale background](docs/images/banner.png)
+
 # CompleteTech-LLC community health files
 
 This repository holds the organization landing page and the default community health files for public repositories under [CompleteTech-LLC](https://github.com/CompleteTech-LLC), published by Complete Tech LLC.
