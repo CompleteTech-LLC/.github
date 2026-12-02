@@ -19,6 +19,18 @@
   "visibility": "public"
  },
  "outputs": {
+  "README.md": {
+   "bytes": 3122,
+   "fingerprint": "c4605b84b1151f4f9846d32ce6d6b94c285c937dbbfe9e4942ae5f0dfb92c235",
+   "repository_id": 1208138580,
+   "sha256": "590bd45f563d58a3b8ebf6cb58e6eef4c09bd8b59ef31c66ace26cb5cb557f26",
+   "staged_description": {
+    "live_description_sha256": "3a8d746b6c351b3a4dd35c5e182eaa170c837aa9c16ea2062a041eb75a78c237",
+    "sha256": "1df676e6d38a158d9e8d984647cc6ecc39b7dcb0fc2578ab320c661070fbddee",
+    "text": "Organization profile and default community files for CompleteTech-LLC."
+   },
+   "tagline_sha256": "536c8e870a9c4d4243a7b8a5cc1257156102705669cca6dae6f9624d04717b98"
+  },
   "banner.png": {
    "bytes": 109705,
    "chips": [
