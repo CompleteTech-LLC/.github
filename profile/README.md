@@ -20,17 +20,17 @@ Complete Tech LLC publishes teaching notebooks, reusable agent skills, and small
 <tr>
 <td width="33%" valign="top" align="center">
 <img src="https://raw.githubusercontent.com/CompleteTech-LLC/.github/main/profile/assets/tile-skills.jpg" alt="Translucent document pages linked by glowing lines to an amber star" width="160"/><br/>
-<b><a href="https://github.com/CompleteTech-LLC/agentic-services-orchestrator-skill">Agent skills</a></b><br/>
+<b><a href="https://github.com/CompleteTech-Skills/agentic-services-orchestrator-skill">Agent skills</a></b><br/>
 Branded document and workflow skills for Claude and Codex, coordinated by the orchestrator.
 </td>
 <td width="33%" valign="top" align="center">
 <img src="https://raw.githubusercontent.com/CompleteTech-LLC/.github/main/profile/assets/tile-ledger.jpg" alt="A glowing stack of ledger rows feeding a bar chart and a meter dial" width="160"/><br/>
-<b><a href="https://github.com/CompleteTech-LLC/ai-usage-ledger-skill">ai-usage-ledger-skill</a></b><br/>
+<b><a href="https://github.com/CompleteTech-Skills/ai-usage-ledger-skill">ai-usage-ledger-skill</a></b><br/>
 Compile, de-duplicate, price and attribute local AI coding-agent calls.
 </td>
 <td width="33%" valign="top" align="center">
 <img src="https://raw.githubusercontent.com/CompleteTech-LLC/.github/main/profile/assets/tile-learn.jpg" alt="An open notebook with a glowing path of lesson nodes rising toward an amber star" width="160"/><br/>
-<b><a href="https://github.com/CompleteTech-LLC/jev-learning-lab">jev-learning-lab</a></b><br/>
+<b><a href="https://github.com/Jev-Engineering/jev-learning-lab">jev-learning-lab</a></b><br/>
 Self-contained Jupyter course on building auditable agents; 42 lessons and offline fixtures.
 <br/><br/>
 <b><a href="https://github.com/CompleteTech-LLC/build-ai-workflows-in-5-steps">build-ai-workflows-in-5-steps</a></b><br/>
@@ -43,26 +43,26 @@ Provider-agnostic Jupyter lesson on context priming, task decomposition, and wor
 
 ### Agent skills
 
-Branded document and workflow skills for Claude and Codex. Start with the orchestrator, which coordinates the library.
+Branded document and workflow skills for Claude and Codex. They now live in the [CompleteTech-Skills](https://github.com/CompleteTech-Skills) organization. Start with the orchestrator, which coordinates the library.
 
-- [agentic-services-orchestrator-skill](https://github.com/CompleteTech-LLC/agentic-services-orchestrator-skill) - Coordinate the CompleteTech LLC agentic services skill library: lifecycle routing, sequencing, handoffs, and approval gates.
-- [agentic-discovery-skill](https://github.com/CompleteTech-LLC/agentic-discovery-skill) - Create branded CompleteTech LLC discovery and scoping PDFs (intake, workflow maps, readiness, requirements briefs) for agentic development.
-- [agentic-email-skill](https://github.com/CompleteTech-LLC/agentic-email-skill) - Draft CompleteTech LLC sales and lifecycle email copy and sequences, rendered as branded PDFs.
-- [agentic-proposal-skill](https://github.com/CompleteTech-LLC/agentic-proposal-skill) - Create branded CompleteTech LLC agentic development proposals, statements of work, and pilot plans as PDFs.
-- [agentic-contract-skill](https://github.com/CompleteTech-LLC/agentic-contract-skill) - Generate branded CompleteTech LLC services agreement PDFs with cover, letterhead, watermark and addressed envelope from approved terms.
-- [agentic-invoice-skill](https://github.com/CompleteTech-LLC/agentic-invoice-skill) - Create branded CompleteTech LLC invoice PDFs for agentic development services, from deposit through final payment.
-- [agentic-delivery-skill](https://github.com/CompleteTech-LLC/agentic-delivery-skill) - Create branded CompleteTech LLC delivery execution PDFs (kickoff, status, evaluation, launch readiness, handoff) for agentic pilots.
-- [agentic-security-review-skill](https://github.com/CompleteTech-LLC/agentic-security-review-skill) - Create branded CompleteTech LLC security, safety, and launch-readiness review PDFs for agentic workflows.
-- [agentic-customer-success-skill](https://github.com/CompleteTech-LLC/agentic-customer-success-skill) - Create branded CompleteTech LLC customer success PDFs (account profiles, health scorecards, QBRs, renewal and expansion briefs).
-- [agentic-case-study-skill](https://github.com/CompleteTech-LLC/agentic-case-study-skill) - Create branded CompleteTech LLC case studies, testimonials, and proof assets from client-approved outcomes.
-- [agentic-envelope-skill](https://github.com/CompleteTech-LLC/agentic-envelope-skill) - Generate branded CompleteTech LLC printable #10 addressed envelope PDFs and delivery packages.
-- [ai-usage-ledger-skill](https://github.com/CompleteTech-LLC/ai-usage-ledger-skill) - Compile, de-duplicate, price and attribute local AI coding-agent usage into a ledger with a branded dashboard (CompleteTech LLC skill).
-- [org-time-tracking-skill](https://github.com/CompleteTech-LLC/org-time-tracking-skill) - Account for time spent with one organization from Outlook, Teams and calendar evidence, as a workbook and branded report (CompleteTech LLC skill).
+- [agentic-services-orchestrator-skill](https://github.com/CompleteTech-Skills/agentic-services-orchestrator-skill) - Coordinate the CompleteTech LLC agentic services skill library: lifecycle routing, sequencing, handoffs, and approval gates.
+- [agentic-discovery-skill](https://github.com/CompleteTech-Skills/agentic-discovery-skill) - Create branded CompleteTech LLC discovery and scoping PDFs (intake, workflow maps, readiness, requirements briefs) for agentic development.
+- [agentic-email-skill](https://github.com/CompleteTech-Skills/agentic-email-skill) - Draft CompleteTech LLC sales and lifecycle email copy and sequences, rendered as branded PDFs.
+- [agentic-proposal-skill](https://github.com/CompleteTech-Skills/agentic-proposal-skill) - Create branded CompleteTech LLC agentic development proposals, statements of work, and pilot plans as PDFs.
+- [agentic-contract-skill](https://github.com/CompleteTech-Skills/agentic-contract-skill) - Generate branded CompleteTech LLC services agreement PDFs with cover, letterhead, watermark and addressed envelope from approved terms.
+- [agentic-invoice-skill](https://github.com/CompleteTech-Skills/agentic-invoice-skill) - Create branded CompleteTech LLC invoice PDFs for agentic development services, from deposit through final payment.
+- [agentic-delivery-skill](https://github.com/CompleteTech-Skills/agentic-delivery-skill) - Create branded CompleteTech LLC delivery execution PDFs (kickoff, status, evaluation, launch readiness, handoff) for agentic pilots.
+- [agentic-security-review-skill](https://github.com/CompleteTech-Skills/agentic-security-review-skill) - Create branded CompleteTech LLC security, safety, and launch-readiness review PDFs for agentic workflows.
+- [agentic-customer-success-skill](https://github.com/CompleteTech-Skills/agentic-customer-success-skill) - Create branded CompleteTech LLC customer success PDFs (account profiles, health scorecards, QBRs, renewal and expansion briefs).
+- [agentic-case-study-skill](https://github.com/CompleteTech-Skills/agentic-case-study-skill) - Create branded CompleteTech LLC case studies, testimonials, and proof assets from client-approved outcomes.
+- [agentic-envelope-skill](https://github.com/CompleteTech-Skills/agentic-envelope-skill) - Generate branded CompleteTech LLC printable #10 addressed envelope PDFs and delivery packages.
+- [ai-usage-ledger-skill](https://github.com/CompleteTech-Skills/ai-usage-ledger-skill) - Compile, de-duplicate, price and attribute local AI coding-agent usage into a ledger with a branded dashboard (CompleteTech LLC skill).
+- [org-time-tracking-skill](https://github.com/CompleteTech-Skills/org-time-tracking-skill) - Account for time spent with one organization from Outlook, Teams and calendar evidence, as a workbook and branded report (CompleteTech LLC skill).
 
 ### Lessons
 
 - [build-ai-workflows-in-5-steps](https://github.com/CompleteTech-LLC/build-ai-workflows-in-5-steps) - Provider-agnostic Jupyter lesson on context priming, task decomposition and workflow crystallization, from goal image to code.
-- [jev-learning-lab](https://github.com/CompleteTech-LLC/jev-learning-lab) - Self-contained Jupyter course on building auditable agents with JEV; 42 lessons and offline fixtures.
+- [jev-learning-lab](https://github.com/Jev-Engineering/jev-learning-lab) - Self-contained Jupyter course on building auditable agents with JEV; 42 lessons and offline fixtures.
 
 ### Tools and prototypes
 
@@ -71,7 +71,7 @@ Branded document and workflow skills for Claude and Codex. Start with the orches
 - [sb16-patent-lifecycle-client](https://github.com/CompleteTech-LLC/sb16-patent-lifecycle-client) - Browser-only prototype that parses USPTO PTO/SB/16 cover sheet PDFs into a patent lifecycle tracker.
 - [stt-app](https://github.com/CompleteTech-LLC/stt-app) - Signal STT: secure Next.js speech-to-text app with live mic and file upload, using server-side OpenAI calls.
 - [LoL_OBS_Overlay](https://github.com/CompleteTech-LLC/LoL_OBS_Overlay) - Real-time League of Legends account monitor that generates auto-updating OBS overlays for streamers.
-- [anime-js](https://github.com/CompleteTech-LLC/anime-js) - Anime.js homepage-style scroll animation clone built with React, Vite, Anime.js, and Three.js.
+- [qr-code-toolkit](https://github.com/CompleteTech-LLC/qr-code-toolkit) - Self-hosted QR code generator with customizable SVG designs, PNG export, dynamic destinations, and optional YOURLS integration.
 
 ### Organization
 
@@ -81,7 +81,7 @@ Branded document and workflow skills for Claude and Codex. Start with the orches
 
 Forks of other projects; credit and licenses belong to their upstream authors.
 
-- [openclaw](https://github.com/CompleteTech-LLC/openclaw), [unstract](https://github.com/CompleteTech-LLC/unstract), [herdr](https://github.com/CompleteTech-LLC/herdr), [the-Kitchen](https://github.com/CompleteTech-LLC/the-Kitchen)
+- [unstract](https://github.com/CompleteTech-LLC/unstract), [herdr](https://github.com/CompleteTech-LLC/herdr), [the-Kitchen](https://github.com/CompleteTech-LLC/the-Kitchen)
 - Archived: [PatentMine](https://github.com/CompleteTech-LLC/PatentMine)
 - Copy of a third-party workshop: [way-back-home](https://github.com/CompleteTech-LLC/way-back-home) (Google Cloud AI agent workshop, Apache-2.0).
 
