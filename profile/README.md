@@ -69,7 +69,7 @@ Branded document and workflow skills for Claude and Codex. They now live in the 
 - [claw-links](https://github.com/CompleteTech-DiscordApps/claw-links) - Cross-platform launcher that opens Discord links in a managed, hardened Firefox profile (early scaffold).
 - [cockpit-intel-gpu-overview](https://github.com/CT-Infrastructure/cockpit-intel-gpu-overview) - Cockpit extension that shows Intel Arc Pro B60 GPU telemetry collected from xpu-smi.
 - [sb16-patent-lifecycle-client](https://github.com/CompleteTech-Patent-IP/sb16-patent-lifecycle-client) - Browser-only prototype that parses USPTO PTO/SB/16 cover sheet PDFs into a patent lifecycle tracker.
-- [stt-app](https://github.com/CompleteTech-LLC/stt-app) - Signal STT: secure Next.js speech-to-text app with live mic and file upload, using server-side OpenAI calls.
+- [signal-stt](https://github.com/CompleteTech-LLC/signal-stt) - Signal STT: secure Next.js speech-to-text app with live mic and file upload, using server-side OpenAI calls.
 - [lol-obs-overlay](https://github.com/CompleteTech-Streaming/lol-obs-overlay) - Real-time League of Legends account monitor that generates auto-updating OBS overlays for streamers.
 - [qr-code-toolkit](https://github.com/CompleteTech-LLC/qr-code-toolkit) - Self-hosted QR code generator with customizable SVG designs, PNG export, dynamic destinations, and optional YOURLS integration.
 
