@@ -2,7 +2,7 @@
 
 # CompleteTech-LLC community health files
 
-This repository holds the organization landing page and the default community health files for public repositories under [CompleteTech-LLC](https://github.com/CompleteTech-LLC), published by Complete Tech LLC.
+This repository holds the organization landing page and the default community health files for public repositories under [CompleteTech-LLC](https://github.com/CompleteTech-LLC), published by CompleteTech LLC.
 
 | File | Purpose |
 |---|---|

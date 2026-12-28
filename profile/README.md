@@ -12,7 +12,7 @@
 
 ## What we build
 
-Complete Tech LLC publishes teaching notebooks, reusable agent skills, and small tools. Most repositories are early or prototype-stage; each README says what it does and what it does not.
+CompleteTech LLC publishes teaching notebooks, reusable agent skills, and small tools. Most repositories are early or prototype-stage; each README says what it does and what it does not.
 
 ## Featured
 
@@ -66,11 +66,11 @@ Branded document and workflow skills for Claude and Codex. They now live in the 
 
 ### Tools and prototypes
 
-- [claw-links](https://github.com/CompleteTech-LLC/claw-links) - Cross-platform launcher that opens Discord links in a managed, hardened Firefox profile (early scaffold).
-- [cockpit-intel-gpu-overview](https://github.com/CompleteTech-LLC/cockpit-intel-gpu-overview) - Cockpit extension that shows Intel Arc Pro B60 GPU telemetry collected from xpu-smi.
-- [sb16-patent-lifecycle-client](https://github.com/CompleteTech-LLC/sb16-patent-lifecycle-client) - Browser-only prototype that parses USPTO PTO/SB/16 cover sheet PDFs into a patent lifecycle tracker.
+- [claw-links](https://github.com/CompleteTech-DiscordApps/claw-links) - Cross-platform launcher that opens Discord links in a managed, hardened Firefox profile (early scaffold).
+- [cockpit-intel-gpu-overview](https://github.com/CT-Infrastructure/cockpit-intel-gpu-overview) - Cockpit extension that shows Intel Arc Pro B60 GPU telemetry collected from xpu-smi.
+- [sb16-patent-lifecycle-client](https://github.com/CompleteTech-Patent-IP/sb16-patent-lifecycle-client) - Browser-only prototype that parses USPTO PTO/SB/16 cover sheet PDFs into a patent lifecycle tracker.
 - [stt-app](https://github.com/CompleteTech-LLC/stt-app) - Signal STT: secure Next.js speech-to-text app with live mic and file upload, using server-side OpenAI calls.
-- [LoL_OBS_Overlay](https://github.com/CompleteTech-LLC/LoL_OBS_Overlay) - Real-time League of Legends account monitor that generates auto-updating OBS overlays for streamers.
+- [lol-obs-overlay](https://github.com/CompleteTech-Streaming/lol-obs-overlay) - Real-time League of Legends account monitor that generates auto-updating OBS overlays for streamers.
 - [qr-code-toolkit](https://github.com/CompleteTech-LLC/qr-code-toolkit) - Self-hosted QR code generator with customizable SVG designs, PNG export, dynamic destinations, and optional YOURLS integration.
 
 ### Organization
@@ -81,8 +81,8 @@ Branded document and workflow skills for Claude and Codex. They now live in the 
 
 Forks of other projects; credit and licenses belong to their upstream authors.
 
-- [unstract](https://github.com/CompleteTech-LLC/unstract), [herdr](https://github.com/CompleteTech-LLC/herdr), [the-Kitchen](https://github.com/CompleteTech-LLC/the-Kitchen)
-- Archived: [PatentMine](https://github.com/CompleteTech-LLC/PatentMine)
+- [unstract](https://github.com/CompleteTech-LLC/unstract), [herdr](https://github.com/CompleteTech-Skills/herdr), [the-Kitchen](https://github.com/CompleteTech-LLC/the-Kitchen)
+- Archived: [PatentMine](https://github.com/CompleteTech-Patent-IP/PatentMine)
 - Copy of a third-party workshop: [way-back-home](https://github.com/CompleteTech-LLC/way-back-home) (Google Cloud AI agent workshop, Apache-2.0).
 
 ## Limits
