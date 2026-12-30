@@ -15,4 +15,4 @@ Create one simple square icon (1:1 aspect ratio) in a flat, clean vector style. 
 
 ## `docs/images/banner.png`
 
-GitHub Showcase 1.0.0 composed the finished image with local profile or repository typography. SHA-256 `b7e97d8fedf5700127fde6a27870d65dc416ed5760b6b416d315b95e6c9522c8`.
+GitHub Showcase 1.0.0 composed the finished image with local profile or repository typography. SHA-256 `029c842af4187ef62a5b34ed932e092a5e0c954a9eb0c9b678e2e8511e4fd437`.
