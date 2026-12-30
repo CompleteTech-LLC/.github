@@ -1,12 +1,12 @@
 {
- "config_sha256": "06c33ba1e49aafdf8cd56813a9b1ac3c193bba6dc7d026f9adc9e6a12b142214",
- "fingerprint": "c4605b84b1151f4f9846d32ce6d6b94c285c937dbbfe9e4942ae5f0dfb92c235",
+ "config_sha256": "49c38d02734507c6293afc1c3f4fec704969d03c9bd1df4b1661dd924e1b857a",
+ "fingerprint": "2bdd12eadf52eb0191ad78448d38e08cf9a68f42df7d06931e35b0e8dcd65f66",
  "inputs": {
-  "description": "Organization profile and default community health files for CompleteTech LLC.",
+  "description": "Browse the CompleteTech-LLC organization profile and default community health files for its repositories.",
   "icon_sha256": "5571b105a0f207ae28da3d95942c9fb9859124c10fb934f1f46e93a83dc6126b",
   "language": null,
   "license": null,
-  "override_sha256": null,
+  "override_sha256": "f6266168467d91c19ef568b0a7fa896abfb6cd00209b0e84d03d58a9370a9abc",
   "owner": "CompleteTech-LLC",
   "repo": ".github",
   "topics": [
@@ -20,51 +20,56 @@
  },
  "outputs": {
   "banner.png": {
-   "bytes": 109705,
+   "bytes": 132185,
    "chips": [
     {
      "box": [
       520,
-      241.6,
-      128.2,
-      38
-     ],
-     "kind": "key",
-     "source": "cli",
-     "text": "Org profile"
-    },
-    {
-     "box": [
-      660.2,
-      241.6,
-      133.5,
+      257.9,
+      199.3,
       38
      ],
      "kind": "attr",
-     "source": "cli",
-     "text": "Health files"
+     "source": "override",
+     "text": "Org-wide defaults"
     },
     {
      "box": [
-      805.7,
-      241.6,
-      145.3,
+      731.3,
+      257.9,
+      205.1,
       38
      ],
      "kind": "attr",
-     "source": "cli",
-     "text": "Org defaults"
+     "source": "override",
+     "text": "Community health"
+    },
+    {
+     "box": [
+      948.4,
+      257.9,
+      178.2,
+      38
+     ],
+     "kind": "attr",
+     "source": "override",
+     "text": "Issue templates"
     }
    ],
-   "fingerprint": "c4605b84b1151f4f9846d32ce6d6b94c285c937dbbfe9e4942ae5f0dfb92c235",
-   "icon_source": "cli",
+   "fingerprint": "2bdd12eadf52eb0191ad78448d38e08cf9a68f42df7d06931e35b0e8dcd65f66",
+   "icon_source": "repo",
    "px": [
     2560,
     720
    ],
    "repository_id": 1208138580,
    "scale": 2,
-   "sha256": "b7e97d8fedf5700127fde6a27870d65dc416ed5760b6b416d315b95e6c9522c8"
+   "sha256": "029c842af4187ef62a5b34ed932e092a5e0c954a9eb0c9b678e2e8511e4fd437"
+  },
+  "card.svg": {
+   "exempt": "exempt:no-card",
+   "fingerprint": "2bdd12eadf52eb0191ad78448d38e08cf9a68f42df7d06931e35b0e8dcd65f66",
+   "repository_id": 1208138580
   }
  },
  "schema": 1,
